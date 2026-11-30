@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="../TestProject1/TestProject1.csproj" />
+  <Project Path="tests/TestProject1/TestProject1.csproj" />
   <Project Path="PrologMobile.csproj" />
 </Solution>

@@ -55,7 +55,7 @@ A successful response contains categories sorted by name, each with its inventor
 From the repository root:
 
 ```powershell
-dotnet test ..\TestProject1\TestProject1.csproj
+dotnet test .\tests\TestProject1\TestProject1.csproj
 ```
 
 The MSTest project references the application and covers aggregation transformations and overflow, as well as API response parsing, upstream error responses, malformed JSON, and cancellation behavior. No live upstream API or API key is needed to run the tests; the HTTP client is exercised with a stub message handler.
