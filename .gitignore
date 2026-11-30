@@ -1,0 +1,14 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio and IDE files
+.vs/
+*.user
+*.suo
+
+# Test output
+TestResults/
+
+# Local launch settings may contain developer-specific values or secrets
+Properties/launchSettings.json
